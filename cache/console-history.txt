@@ -1,0 +1,2 @@
+npx hardhat run --network helaTestnet -e "console.log('Deployer address:', (await ethers.getSigners())[0].address)"
+npm run deploy:hela:testnet

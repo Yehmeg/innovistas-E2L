@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "network": "Hela Official Runtime Testnet",
+  "chainId": 666888,
+  "contractAddress": "0xb72bf6476F028185525861ED2FDB695481d87008",
+  "transactionHash": "0x139d5386d8bad692d5d99d19643a123980a7e01daad5ebb841f66d73b550d8b2",
+  "gasPrice": "1000 Gwei",
+  "gasLimit": 10000000,
+  "actualCost": "10.0 HLUSD",
+  "deployedAt": "2025-10-04T21:04:06.627Z",
+  "deployer": "0xAAcE9c925f5d932377495E3A3090b78DEfcDF55D",
+  "contractExplorer": "https://testnet-blockexplorer.helachain.com/address/0xb72bf6476F028185525861ED2FDB695481d87008",
+  "transactionExplorer": "https://testnet-blockexplorer.helachain.com/tx/0x139d5386d8bad692d5d99d19643a123980a7e01daad5ebb841f66d73b550d8b2"
+}

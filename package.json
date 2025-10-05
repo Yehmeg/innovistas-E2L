@@ -1,0 +1,57 @@
+{
+  "name": "studychain-e2l",
+  "version": "1.0.0",
+  "description": "StudyChain E2L - Team Innovistas Blockchain Platform",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:hela:testnet": "hardhat run scripts/deploy.js --network helaTestnet",
+    "deploy:hela:mainnet": "hardhat run scripts/deploy.js --network helaMainnet",
+    "deploy:hela": "npm run deploy:hela:testnet",
+    "verify:hela:testnet": "hardhat verify --network helaTestnet",
+    "verify:hela:mainnet": "hardhat verify --network helaMainnet",
+    "frontend:install": "cd frontend && npm install",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "dev": "npm run frontend:dev",
+    "start": "npm run frontend:dev",
+    "deploy:hela:minimal": "hardhat run scripts/deploy-hela-minimal.js --network helaTestnet",
+    "deploy:hela:highgas": "hardhat run scripts/deploy-hela-high-gas.js --network helaTestnet",
+    "deploy:hela:1000gwei": "hardhat run scripts/deploy-hela-1000gwei.js --network helaTestnet"
+  },
+  "keywords": [
+    "blockchain",
+    "education",
+    "DeFi",
+    "social",
+    "Web3",
+    "hackathon",
+    "Hela"
+  ],
+  "author": "Team Innovistas",
+  "license": "MIT",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@nomicfoundation/solidity-analyzer-darwin-arm64": "^0.1.2",
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.1.0",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "chai": "^4.5.0",
+    "hardhat": "^2.26.3",
+    "hardhat-gas-reporter": "^1.0.10",
+    "mocha": "^10.8.2"
+  }
+}
